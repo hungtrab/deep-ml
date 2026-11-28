@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T17:32:49.772Z",
+  "generated_at": "2026-11-28T06:29:05.029Z",
   "items": {
     "problem:12": {
       "kind": "problem",
@@ -87,6 +87,19 @@
       "last_pushed_at": "2026-11-27T17:32:48.197Z",
       "language": "python",
       "lines": 24
+    },
+    "problem:1256": {
+      "kind": "problem",
+      "id": "1256",
+      "title": "INT4 Pack/Unpack and Weight-Only W4A16 Matmul",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1256",
+      "path": "problems/1256-int4-pack-unpack-and-weight-only-w4a16-matmul",
+      "first_solved_at": "2026-11-28T06:29:04.409Z",
+      "last_pushed_at": "2026-11-28T06:29:04.409Z",
+      "language": "python",
+      "lines": 43
     }
   }
 }
