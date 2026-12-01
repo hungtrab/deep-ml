@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T06:29:05.029Z",
+  "generated_at": "2026-12-01T02:16:20.342Z",
   "items": {
     "problem:12": {
       "kind": "problem",
@@ -100,6 +100,17 @@
       "last_pushed_at": "2026-11-28T06:29:04.409Z",
       "language": "python",
       "lines": 43
+    },
+    "math:152": {
+      "kind": "math",
+      "id": "152",
+      "title": "Quantization Noise: Bits, Error Variance and SNR",
+      "difficulty": "medium",
+      "category": "Quantization",
+      "url": "https://www.deep-ml.com/math-problems/152",
+      "path": "math/0152-quantization-noise-bits-error-variance-and-snr",
+      "first_solved_at": "2026-12-01T02:16:19.487Z",
+      "last_pushed_at": "2026-12-01T02:16:19.487Z"
     }
   }
 }
