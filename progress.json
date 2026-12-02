@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:16:20.342Z",
+  "generated_at": "2026-12-02T08:48:54.889Z",
   "items": {
     "problem:12": {
       "kind": "problem",
@@ -111,6 +111,19 @@
       "path": "math/0152-quantization-noise-bits-error-variance-and-snr",
       "first_solved_at": "2026-12-01T02:16:19.487Z",
       "last_pushed_at": "2026-12-01T02:16:19.487Z"
+    },
+    "problem:908": {
+      "kind": "problem",
+      "id": "908",
+      "title": "Implement LayerNorm from Scratch",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/908",
+      "path": "problems/0908-implement-layernorm-from-scratch",
+      "first_solved_at": "2026-12-02T08:48:53.849Z",
+      "last_pushed_at": "2026-12-02T08:48:53.849Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
