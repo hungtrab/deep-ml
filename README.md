@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**10** solved · 7 problems · 0 labs · 3 math · 0 intuition
+**11** solved · 8 problems · 0 labs · 3 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Compute TTFT ITL and TPS from a Token Timestamp Stream](https://www.deep-ml.com/problems/411) | easy | 2026-11-27 | [solution](problems/0411-compute-ttft-itl-and-tps-from-a-token-timestamp-stream) |
 | [Implement LayerNorm from Scratch](https://www.deep-ml.com/problems/908) | easy | 2026-12-02 | [solution](problems/0908-implement-layernorm-from-scratch) |
+| [Implement RMSNorm (Root Mean Square Layer Normalization)](https://www.deep-ml.com/problems/372) | easy | 2026-12-03 | [solution](problems/0372-implement-rmsnorm-root-mean-square-layer-normalization) |
 | [Linear Kernel Function](https://www.deep-ml.com/problems/45) | easy | 2026-11-27 | [solution](problems/0045-linear-kernel-function) |
 | [Implement INT8 Quantization](https://www.deep-ml.com/problems/294) | medium | 2026-11-27 | [solution](problems/0294-implement-int8-quantization) |
 | [Post-Training Quantization with Per-Channel Scale Factors](https://www.deep-ml.com/problems/426) | medium | 2026-11-27 | [solution](problems/0426-post-training-quantization-with-per-channel-scale-factors) |
