@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:20:02.419Z",
+  "generated_at": "2026-12-05T09:37:16.837Z",
   "items": {
     "problem:12": {
       "kind": "problem",
@@ -137,6 +137,19 @@
       "last_pushed_at": "2026-12-03T06:20:01.614Z",
       "language": "python",
       "lines": 16
+    },
+    "problem:71": {
+      "kind": "problem",
+      "id": "71",
+      "title": "Calculate Root Mean Square Error (RMSE)",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/71",
+      "path": "problems/0071-calculate-root-mean-square-error-rmse",
+      "first_solved_at": "2026-12-05T09:37:15.815Z",
+      "last_pushed_at": "2026-12-05T09:37:15.815Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
